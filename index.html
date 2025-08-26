@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación del proyecto</title>
+  <link rel="icon" type="image/png" href="recursos/bloc-de-dibujo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Botón para abrir/cerrar sidebar -->
+  <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <ul>
+      <li>
+        <a href="#" onclick="showInicio('Presentación')" id="link-Presentación">
+          <span class="icon">👤🐄</span> Presentación
+        </a>
+      </li>
+    </ul>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Modo Oscuro</button>
+  </div>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>
+      Software de balanceo para cálculo de raciones para bovinos en las diferentes etapas productivas en el centro biotecnológico del caribe
+    </h1>
+    <p>
+      El Software de Balanceo y Cálculo de Raciones para Bovinos es una herramienta informática desarrollada para optimizar la nutrición del ganado bovino en diferentes etapas productivas (crecimiento, mantenimiento, gestación, lactancia y engorde).
+    </p>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <div id="inicio-Presentación" class="inicio-content active">
+      <section>
+        <h2 onclick="toggleSubContent(this)">Ponentes</h2>
+        <div class="sub-content">
+          <p>Angel David Goyoneche Contreras</p>
+          <p>Edgar Enrique Hurtado Marroquín</p>
+          <p>Juan Camilo Goyoneche Contreras</p>
+        </div>
+      </section>
+      <br>
+      <section class="contenido-section">
+        
+
+        <div class="contenido-texto">
+          <h2 onclick="toggleSubContent(this)">Contenido</h2>
+           <div class="sub-content">
+             <ul>
+               <li>1.1 Introducción</li>
+               <li>1.2 Objetivo General</li>
+               <li>1.3 Objetivos Específicos</li>
+               <li>1.4 Problema</li>
+               <li>1.5 Justificación</li>
+               <li>1.6 Alcance</li>
+               <li>1.7 Diagramas</li>
+               <li>1.8 Herramientas de desarrollo frontend</li>
+               <li>1.9 Herramientas de desarrollo backend</li>
+               <li>2.  Utilidades para el backend</li>
+               <li>2.1 Otras Herramientas</li>
+               <li>2.2 Plataformas de despliegue</li>
+               <li>2.3 Presentación de prototipo</li>
+               <li>2.4 Presentación del software</li>
+             </ul>
+            </div>
+        </div>
+        <!--Imagen ilstración-->
+        <div class="contenido-img">
+          <br><br><br>
+          <img src="imagenes/aprendicesganaderia.jpg" alt="aprendicesganaderia">
+        </div>
+      </section>
+      <br>
+      <section class="introduccion">
+        <h2 onclick="toggleSubContent(this)">1.1 Introducción</h2>
+          <div class="sub-content">
+            <div class="introduccion-container">
+              <!--texto a la izquierda-->
+              <div class="introduccion-texto">
+                <p>
+                 La ganadería es clave para la economía, la seguridad alimentaria y la cultura del Caribe, aportando carne y lácteos al mercado local e internacional. El Centro Biotecnológico del Caribe (CBC), ubicado en La via la Paz, busca fortalecer este sector mediante la innovación. Actualmente, carece de una herramienta propia para calcular y balancear raciones para bovinos, lo que limita la eficiencia y personalización de la nutrición animal.
+                 Este proyecto propone desarrollar un software adaptado a las condiciones de la región, que optimice la alimentación en todas las etapas productivas, genere reportes y mejore la productividad y rentabilidad de los ganaderos. Además, reforzará la autonomía del CBC, impulsará la investigación y fomentará el desarrollo sostenible del sector ganadero, sirviendo como modelo de innovación a nivel regional e internacional.
+
+                </p>
+              </div>
+               
+              </div>
+            </div>    
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.2 Objetivo General</h2>
+        <div class="sub-content">
+          <p>
+            Desarrollar un software para el balanceo y cálculo de raciones en bovinos, proporcionando una herramienta que permita optimizar la nutrición del ganado, asegurando una dieta equilibrada en las diferentes etapas productivas, mejorando así la productividad del ganado.
+
+          </p>
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.3 Objetivos Específicos</h2>
+        <div class="sub-content">
+          <ul>
+            <li>Realizar un sondeo con el instructor y aprendices de tecnólogos de producción ganaderas en el conocimiento de software sobre el balance de raciones en los bovinos. Elaborando consolidados de las tablas de requerimientos (NRC) para evaluar la eficacia de las raciones en la producción y salud del ganado. </li>
+            <br>
+            <li>Consolidar una base de datos de la composición bromatológica (análisis nutricional) de las especies y materias primas más representativas de la zona, para poder programar el balanceo de las raciones en los bovinos de acuerdo con su etapa de producción. </li>
+            <br>
+            <li>Codificar los componentes frontend y backend de acuerdos con los requerimientos analizados. Realizando pruebas del software en entornos simulados reales para garantizar su eficacia y fiabilidad en diferentes condiciones de uso. </li>
+            <br>
+            <li>Capacitar a los usuarios finales en el uso adecuado del software.</li>
+          </ul>
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.4 Planteamiento del Problema</h2>
+        <div class="sub-content">
+          <p>
+            El centro biotecnológico del caribe (CBC) no cuenta con un software propio para realizar el balance y la formulación de las raciones.
+            Actualmente, el CBC  depende de herramientas o software externo para realizar el balance y la formulación de las raciones. Esto  implica costos adicionales en licencias de software o tarifas de suscripción y la falta de control sobre las actualizaciones y personalizaciones del software.
+            Contar con un software propio otorgaría al CBC mayor independencia y autonomía en términos de desarrollo y mantenimiento del sistema. Esto les permitiría adaptar el software según sea necesario para satisfacer las cambiantes necesidades del centro sin depender de terceros o proveedores.
+
+          </p>
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.5 Justificación</h2>
+        <div class="sub-content">
+          <p>
+            El software de balanceo y cálculo de raciones para bovinos permite optimizar la nutrición animal ajustando proteínas, carbohidratos, minerales y vitaminas según cada etapa productiva. Automatiza los cálculos, ahorra tiempo, reduce errores y evita el desperdicio de alimento. Al adaptarse a las características específicas de cada animal, mejora la precisión y facilita decisiones informadas sobre la alimentación. Esto se traduce en mayor rentabilidad, eficiencia y competitividad para los ganaderos.
+
+          </p>
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.6 Alcance</h2>
+        <div class="sub-content">
+          <p>
+            El principal enfoque se llevará a cabo en el Centro Biotecnológico del Caribe (CBC), situado en el kilómetro 7 vía La Paz. Se centrará en el programa de ganadería para el balanceo y cálculo de las raciones en bovinos durante sus distintas etapas productivas. Este desarrollo podrá ser implementado en los centros de formación donde se imparta el programa de ganadería del Sena.
+
+          </p>
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.7 Diagramas</h2>
+        <div class="sub-content">
+          <h3>Modelo Relacional</h3>
+          <img src="imagenes/modelo relacional.jpg" width="1100">
+          <h3>Diagrama de Software</h3>
+          <img src="imagenes/arquitectura del software.png" width="1100">
+          <h3>Diagrama de hardware</h3>
+          <img src="imagenes/arquitectura del hardware.png" width="1100">
+          <h3>Diagrama de actividades</h3>
+          <img src="imagenes/diagrama de actividades.png.crdownload.png"width  ="800">
+        </div>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.8 Herramientas de desarrollo frontend</h2>
+        <div class="sub-content">
+          <h3>Lenguajes</h3>
+          <img src="imagenes/ImagenHTML.svg" alt="100" width="150">
+          <img src="imagenes/ImagenCSS.svg" alt="100"  width="150">
+          <img src="imagenes/ImagenJS.svg" alt="95"   width="125">
+          <h3>Frameworks</h3>
+          <img src="imagenes/ImagenReact.png" alt="">
+          <img src="imagenes/Imagenbustra.svg" alt="">
+          <h3>Entorno</h3>
+          <img src="imagenes/Imagennode.png" alt="">
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">1.9 Herramientas de desarrollo backend</h2>
+        <div class="sub-content">
+          <h3>Lenguaje</h3>
+          <img src="imagenes/Imagenpython.png" alt="">
+          <h3>DBMS</h3>
+          <img src="imagenes/Imagenmysql.svg" alt="">
+          <h3>Framework</h3>
+          <img src="imagenes/Imagenflask.png" alt="">
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">2. Utilidades para el backend</h2>
+        <div class="sub-content">
+          <h3>ORM</h3>
+          <img src="imagenes/Imagensqlalchemy.png" alt="">
+          <h5>SQLAlchemy</h5>
+          <h3>Seguridad</h3>
+          <img src="imagenes/Imagenjsonwebtoken.svg" alt="">
+          <h5>Json Web Token</h5>
+          <h3>Gestión de paquetes</h3>
+          <img src="imagenes/Imagenpip.png" alt="">
+          <h5>Pip</h5>
+          <h3>Documentación</h3>
+          <img src="imagenes/Imagenswagger.png" alt="">
+          <h5>Swagger</h5>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">2.1 Otras herramientas</h2>
+        <div class="sub-content">
+          <h3>Entornos de desarrollo integrados (IDE)</h3>
+          <img src="imagenes/Imagenvisualstudiocode.svg" alt="">
+          <h5>Visual studio code</h5>
+          <h3>Sistemas de control de versiones</h3>
+          <img src="imagenes/Imagengit.svg" alt="">
+          <h5>Git</h5>
+          <img src="imagenes/Imagengithub.svg" alt="">
+          <h5>GitHub</h5>
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">2.2 Plataformas de despliegue</h2>
+        <div class="sub-content">
+          <img src="imagenes/Imagenvercel.svg" alt="">
+          <br>
+          <img src="imagenes/Imagendoker.svg" alt="">
+          <h5>Docker</h5>
+          <br><br>
+          <img src="imagenes/Imagenpythonanywhere.svg" alt="">
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">2.3 prototipo</h2>
+        <div class="sub-content">
+          <img src="imagenes/Imagen1.png" alt="">
+          <img src="imagenes/Imagen2.png" alt="">
+          <img src="imagenes/Imagen3.png" alt="">
+          <img src="imagenes/Imagen4.png" alt="">
+      </section>
+      <br>
+      <section>
+        <h2 onclick="toggleSubContent(this)">2.4 Presentación del software</h2>
+        <div class="sub-content">
+      </section>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Centro Biotecnológico del Caribe (CBC). Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
